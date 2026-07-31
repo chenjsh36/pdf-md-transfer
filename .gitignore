@@ -1,0 +1,9 @@
+node_modules/
+dist/
+assets/
+sample.pdf
+sample.md
+sample-out.pdf
+watermark-test.pdf
+.transify-v2/
+.codebuddy/
